@@ -8,7 +8,7 @@ const App = () => {
       min-h-screen
       bg-[#090705]
       relative
-      overflow-hidden
+      
 
       before:absolute
       before:inset-0
